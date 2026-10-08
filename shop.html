@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop | Queens-Myth – Sandals, Heels &amp; Bags</title>
+<meta name="description" content="Shop Queens-Myth sandals, block mules, flats and bags.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a href="index.html" class="brand"><img src="img/logo.png" alt="Queens-Myth"></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="index.html#about">About</a>
+    <a href="index.html#manufacturing">Manufacturing</a>
+    <a href="shop.html">Shop</a>
+    <a href="index.html#reviews">Reviews</a>
+    <a href="index.html#contact" class="btn btn-sm">Get Connected</a>
+  </nav>
+</header>
+
+<section class="shop-head">
+  <div class="container">
+    <p class="eyebrow">The Collection</p>
+    <h1>Shop <em>Queens-Myth</em></h1>
+    <div class="filters" id="filters"></div>
+  </div>
+</section>
+
+<section class="section shop-body">
+  <div class="container">
+    <div class="products" id="products"></div>
+  </div>
+</section>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="m-name">
+    <button class="modal-x" id="modal-x" aria-label="Close">&times;</button>
+    <img id="m-img" alt="">
+    <div>
+      <h3 id="m-name"></h3>
+      <p class="price" id="m-price"></p>
+      <p class="muted">Online payment is coming soon. Meanwhile, reach out and we'll help you order.</p>
+      <a class="btn" id="m-wa" target="_blank" rel="noopener">Order on WhatsApp</a>
+      <a class="btn btn-ghost" id="m-my" target="_blank" rel="noopener">View on Myntra</a>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container foot">
+    <img src="img/logo.png" alt="Queens-Myth">
+    <p>© 2026 AL-REHMAT FOOTWEAR. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="products.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>
