@@ -84,8 +84,8 @@ p{margin-bottom:1rem}
 .foot-center{display:flex;align-items:center;gap:2rem;flex-wrap:wrap}
 .foot-center p{margin:0}
 .social-links{display:flex;gap:1.2rem}
-.social-links a{color:#888;transition:color .3s}
-.social-links a:hover{color:var(--gold)}
+.social-links a{color:var(--gold);font-weight:600;transition:color .3s,opacity .3s}
+.social-links a:hover{color:#fff;opacity:.9}
 .wa{position:fixed;right:18px;bottom:18px;z-index:40;background:#25d366;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-weight:600;font-size:.85rem;box-shadow:0 6px 20px rgba(0,0,0,.3)}
 
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
